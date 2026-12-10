@@ -10,6 +10,12 @@
 !.yarn/releases
 !.yarn/versions
 
+# Local AI/editor configuration
+.copilot/
+.claude/
+.codex/
+.mcp.json
+
 # testing
 /coverage
 
@@ -39,3 +45,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Public book manuscripts and source folders (covers belong in public/covers/)
+/public/books/
+*.pdf
+*.doc
+*.docx
+*.rtf
+*.epub
+*.txt
+
+# Python tooling and virtual environments
+.venv/
